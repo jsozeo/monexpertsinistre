@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1440px" height="740px" viewBox="0 0 1440 740" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Rectangle_263</title>
+    <defs>
+        <linearGradient x1="50%" y1="0.5%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#F6F6FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DECLARERFR---HP-desktop-Copy" transform="translate(0.000000, -4539.000000)" fill="url(#linearGradient-1)" fill-rule="nonzero">
+            <g id="DECLARERFR_-_HP_desktop" transform="translate(-15.000000, -6.750000)">
+                <rect id="Rectangle_263" x="15" y="4546.5" width="1440" height="738.75"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

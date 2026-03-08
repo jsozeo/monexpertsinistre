@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512px" height="512px" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>refresh</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="refresh" fill="#77E96F" fill-rule="nonzero">
+            <path d="M83.2,179.2 C112,112 179.2,64 256,64 C352,64 428.8,134.4 444.8,224 L508.8,224 C492.8,99.2 387.2,0 256,0 C160,0 76.8,51.2 35.2,131.2 L-2.84217094e-14,96 L-2.84217094e-14,224 L128,224 L83.2,179.2 Z" id="Path"></path>
+            <path d="M512,288 L380.8,288 L428.8,332.8 C400,400 332.8,448 252.8,448 C160,448 80,377.6 64,288 L0,288 C16,412.8 124.8,512 252.8,512 C348.8,512 432,457.6 476.8,380.8 L512,416 L512,288 Z" id="Path"></path>
+        </g>
+    </g>
+</svg>

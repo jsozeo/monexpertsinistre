@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="397.48" height="225.216" viewBox="0 0 397.48 225.216">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.648" y1="0.846" x2="-0.368" y2="4.805" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="gray"/>
+    </linearGradient>
+  </defs>
+  <g id="ILLUSTRATION_Gain_calendrier" data-name="ILLUSTRATION Gain calendrier" transform="translate(-1042.998 -5243.054)">
+    <g id="Confettis" transform="translate(1039.998 5027)">
+      <path id="Tracé_311" data-name="Tracé 311" d="M641.945,212.248l.686,8.223s5.054-1.6,8.708.458,5,7.081,5,7.081l2.883-5.368s-1.594-6.066-5.011-8.78C651.3,211.547,647.956,210.863,641.945,212.248Z" transform="translate(-528.206 4.519)" fill="#085f63"/>
+      <path id="Tracé_312" data-name="Tracé 312" d="M481,199l-.686,8.224s-5.054-1.6-8.708.456-5,7.082-5,7.082l-2.884-5.368s1.594-6.067,5.011-8.781C471.645,198.3,474.986,197.618,481,199Z" transform="translate(-454.722 180.064)" fill="#c8d1e2"/>
+      <path id="Tracé_313" data-name="Tracé 313" d="M555.821,124.581l1.33,5.543s-4.119.244-6.377,2.519-2.134,5.9-2.134,5.9l-3.347-2.769s-.17-4.366,1.765-7.008C548.707,126.51,551.04,125.21,555.821,124.581Z" transform="translate(-542.289 100.772)" fill="#c8d1e2"/>
+      <path id="Tracé_314" data-name="Tracé 314" d="M496.014,83.119l-5.427-1.741s1.928-3.646,1.158-6.759-3.932-4.884-3.932-4.884l4.1-1.424s3.821,2.122,5.074,5.147C498.059,76.038,497.959,78.706,496.014,83.119Z" transform="translate(-332.534 180.34)" fill="#49be7c"/>
+    </g>
+    <g id="_-_2_mois" data-name="- 2 mois" transform="translate(671 2464)">
+      <text id="mois" transform="translate(624.702 2909.129) rotate(-14)" fill="#6b7b9a" font-size="40" font-family="WorkSans-SemiBold, Work Sans" font-weight="600"><tspan x="19.76" y="37">mois</tspan></text>
+      <text id="_-" data-name="-" transform="translate(439.702 2888.129) rotate(-14)" fill="#6b7b9a" font-size="100" font-family="WorkSans-ExtraBold, Work Sans" font-weight="800"><tspan x="40.3" y="93">-</tspan></text>
+      <text id="_2" data-name="2" transform="matrix(0.966, -0.259, 0.259, 0.966, 506.74, 2834.267)" fill="#6b7b9a" font-size="150" font-family="WorkSans-Bold, Work Sans" font-weight="700"><tspan x="20.3" y="140">2</tspan></text>
+    </g>
+    <g id="CALENDRIER" transform="translate(120 -47)">
+      <g id="date" transform="translate(962.375 5285.265) rotate(22)">
+        <path id="Tracé_1631" data-name="Tracé 1631" d="M22724,7269l-4,9.333,89,35.334,27-89.333-40.334-3.334s-34.664,25-36.332,27S22724,7269,22724,7269Z" transform="translate(-23757.088 1893.149) rotate(-22)" fill="#6b7b9a"/>
+        <path id="Tracé_1627" data-name="Tracé 1627" d="M25.5,33.375h96.328V55.654H25.5Z" transform="translate(0 1.977)" fill="#c8d1e2"/>
+        <g id="Groupe_2767" data-name="Groupe 2767" transform="translate(38.323 25.5)">
+          <path id="Tracé_1628" data-name="Tracé 1628" d="M41.38,25.5a5.63,5.63,0,0,0-5.63,5.63v8.444a5.63,5.63,0,1,0,11.259,0V31.13A5.63,5.63,0,0,0,41.38,25.5Z" transform="translate(-22.573 -27.588)" fill="#ffcd49"/>
+          <path id="Tracé_1629" data-name="Tracé 1629" d="M88.88,25.5a5.63,5.63,0,0,0-5.63,5.63v8.444a5.63,5.63,0,1,0,11.259,0V31.13A5.63,5.63,0,0,0,88.88,25.5Z" transform="translate(-34.419 -27.692)" fill="#ffcd49"/>
+        </g>
+        <path id="Tracé_1630" data-name="Tracé 1630" d="M25.5,51.184h96.328v64.2H25.5Z" transform="translate(0 6.447)" fill="url(#linear-gradient)"/>
+      </g>
+      <g id="OK" transform="translate(1648.514 2476.642) rotate(19)">
+        <path id="Tracé_935" data-name="Tracé 935" d="M13.421,0A13.421,13.421,0,1,1,0,13.421,13.421,13.421,0,0,1,13.421,0Z" transform="translate(268 2956)" fill="#77e96f"/>
+        <g id="check-mark_1_" data-name="check-mark (1)" transform="translate(274.71 2964.052)">
+          <g id="Groupe_1712" data-name="Groupe 1712" transform="translate(0 0)">
+            <path id="Tracé_936" data-name="Tracé 936" d="M6.075,15.363a1.559,1.559,0,0,1-2.2,0L.456,11.949a1.558,1.558,0,0,1,2.2-2.2l2.035,2.034a.4.4,0,0,0,.557,0L10.76,6.27a1.558,1.558,0,1,1,2.2,2.2Z" transform="translate(0 -5.814)" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+      <g id="Logo_declarer" data-name="Logo declarer" transform="translate(1060.746 5592.044) rotate(21)">
+        <g id="logo-complete-1" transform="translate(-162 -147)">
+          <path id="Fill-1" d="M3.133,6.828A1.687,1.687,0,1,0,4.82,8.516V6.828Zm0,4.821a3.134,3.134,0,0,1,0-6.267H4.82V3.454H6.265V8.516A3.137,3.137,0,0,1,3.133,11.65Z" transform="translate(0 -2.066)" fill="#412b76" fill-rule="evenodd"/>
+          <path id="Fill-3" d="M54.7,11.028h-.723a1.955,1.955,0,0,1-1.927-1.623,6.863,6.863,0,0,1-.2-1.888v-5.1H53.29v5.1A5.632,5.632,0,0,0,53.437,9c.171.583.4.583.539.583H54.7Z" transform="translate(-31.015 -1.445)" fill="#412b76" fill-rule="evenodd"/>
+          <path id="Fill-5" d="M128.979,10.818h-1.446V6.133c0-1.363.08-2.758,1.037-3.533a3.511,3.511,0,0,1,3.04-.385l.707.151-.3,1.415-.707-.151a2.5,2.5,0,0,0-1.829.095c-.44.357-.5,1.369-.5,2.409Z" transform="translate(-76.295 -1.234)" fill="#412b76" fill-rule="evenodd"/>
+          <g id="Group-9" transform="translate(35.876 3.158)">
+            <path id="Fill-7" d="M1.648,2.4H4.387a1.492,1.492,0,0,0-2.739,0m1.37,4.079A2.942,2.942,0,0,1,.1,3.849S.077,3.7.077,3.63c0-.149,0-.341,0-.636,0,0,0,0,0-.006L.14,2.4a2.938,2.938,0,0,1,5.816.591v.855h-4.4a1.5,1.5,0,0,0,1.46,1.186,2.244,2.244,0,0,0,1.508-.447l.551-.469.937,1.1-.551.469a3.659,3.659,0,0,1-2.445.792" transform="translate(-0.076 -0.056)" fill="#412b76" fill-rule="evenodd"/>
+          </g>
+          <g id="Group-12" transform="translate(23.715 3.158)">
+            <path id="Fill-10" d="M3.034,1.5A1.494,1.494,0,0,0,1.542,2.994v.549A1.494,1.494,0,0,0,3.034,5.035,2.262,2.262,0,0,0,4.526,4.6V2.994A1.494,1.494,0,0,0,3.034,1.5Zm2.938,4.98H4.526V6.24a4.333,4.333,0,0,1-1.492.241A2.942,2.942,0,0,1,.1,3.543V2.994a2.938,2.938,0,1,1,5.875,0V6.482Z" transform="translate(-0.097 -0.056)" fill="#412b76" fill-rule="evenodd"/>
+          </g>
+          <path id="Fill-13" d="M38.837,14.285A2.942,2.942,0,0,1,35.9,11.346V10.8a2.937,2.937,0,0,1,5.07-2.021l.5.525-1.05.995-.5-.525a1.478,1.478,0,0,0-1.083-.466A1.494,1.494,0,0,0,37.345,10.8v.549a1.494,1.494,0,0,0,1.492,1.492,2.571,2.571,0,0,0,1.255-.271l.631-.353.705,1.263-.631.353a3.979,3.979,0,0,1-1.96.455" transform="translate(-21.476 -4.702)" fill="#412b76" fill-rule="evenodd"/>
+          <path id="Fill-15" d="M23.267,2.664,22.62,1.37,25.36,0l.647,1.294Z" transform="translate(-13.532 0)" fill="#77e96f" fill-rule="evenodd"/>
+          <path id="Fill-17" d="M79.12,14.347H77.674V8.841L78,8.627a4.17,4.17,0,0,1,1.891-.649,3.1,3.1,0,0,1,1.823.349l.623.366-.732,1.247-.623-.366a2.25,2.25,0,0,0-1.863.083Z" transform="translate(-46.468 -4.763)" fill="#412b76" fill-rule="evenodd"/>
+          <path id="Fill-19" d="M109.346,14.347H107.9V8.841l.327-.214a4.171,4.171,0,0,1,1.891-.649,3.1,3.1,0,0,1,1.823.349l.623.366-.732,1.247-.623-.366a2.251,2.251,0,0,0-1.863.083Z" transform="translate(-64.55 -4.763)" fill="#412b76" fill-rule="evenodd"/>
+          <g id="Group-23" transform="translate(55.975 3.199)">
+            <path id="Fill-21" d="M1.465,6.393H.019V.887L.346.673A4.17,4.17,0,0,1,2.237.024,3.1,3.1,0,0,1,4.06.372l.623.366L3.951,1.986,3.328,1.62A2.25,2.25,0,0,0,1.465,1.7Z" transform="translate(-0.019 -0.009)" fill="#412b76" fill-rule="evenodd"/>
+          </g>
+          <path id="Fill-24" d="M119.574,21.139a.746.746,0,0,1-.141-.014.767.767,0,0,1-.135-.042.759.759,0,0,1-.125-.066.725.725,0,0,1-.109-.09.694.694,0,0,1-.09-.11.712.712,0,0,1-.066-.125.725.725,0,0,1,0-.553.732.732,0,0,1,.066-.125.687.687,0,0,1,.09-.11.657.657,0,0,1,.109-.09.721.721,0,0,1,.678-.067.7.7,0,0,1,.125.067.681.681,0,0,1,.11.09.708.708,0,0,1,.09.11.737.737,0,0,1,.108.26.718.718,0,0,1,0,.283.761.761,0,0,1-.041.135.739.739,0,0,1-.066.125.714.714,0,0,1-.09.11.755.755,0,0,1-.11.09.729.729,0,0,1-.125.066.769.769,0,0,1-.135.042.751.751,0,0,1-.142.014" transform="translate(-71.101 -11.781)" fill="#77e96f" fill-rule="evenodd"/>
+          <path id="Fill-26" d="M131.2,11.166h-3.282a.027.027,0,0,1-.017-.007c-.715-.637-.274-1.44.355-1.44H131.2Z" transform="translate(-76.295 -5.814)" fill="#150251" fill-rule="evenodd"/>
+          <g id="Group-30" transform="translate(7.4 3.158)">
+            <path id="Fill-28" d="M1.7,2.4H4.435A1.492,1.492,0,0,0,1.7,2.4m1.37,4.079A2.942,2.942,0,0,1,.144,3.849S.125,3.7.125,3.63c0-.149,0-.341,0-.636V2.989L.188,2.4A2.938,2.938,0,0,1,6,2.994v.855h-4.4a1.5,1.5,0,0,0,1.46,1.186,2.244,2.244,0,0,0,1.508-.447l.551-.469.937,1.1-.551.469a3.659,3.659,0,0,1-2.445.792" transform="translate(-0.124 -0.056)" fill="#412b76" fill-rule="evenodd"/>
+          </g>
+        </g>
+      </g>
+      <rect id="Rectangle_628" data-name="Rectangle 628" width="7.309" height="7.309" rx="2" transform="translate(977.184 5364.835) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_640" data-name="Rectangle 640" width="7.309" height="7.309" rx="2" transform="translate(973.184 5373.835) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_647" data-name="Rectangle 647" width="7.309" height="7.309" rx="2" transform="translate(969.184 5382.835) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_629" data-name="Rectangle 629" width="7.309" height="7.309" rx="2" transform="translate(985.861 5368.166) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_641" data-name="Rectangle 641" width="7.309" height="7.309" rx="2" transform="translate(981.861 5377.166) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_648" data-name="Rectangle 648" width="7.309" height="7.309" rx="2" transform="translate(977.861 5386.166) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_630" data-name="Rectangle 630" width="7.309" height="7.309" rx="2" transform="translate(994.189 5371.362) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_639" data-name="Rectangle 639" width="7.309" height="7.309" rx="2" transform="translate(990.189 5380.362) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_646" data-name="Rectangle 646" width="7.309" height="7.309" rx="2" transform="translate(986.189 5389.362) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_631" data-name="Rectangle 631" width="7.309" height="7.309" rx="2" transform="translate(1002.518 5374.559) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_638" data-name="Rectangle 638" width="7.309" height="7.309" rx="2" transform="translate(998.518 5383.559) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_645" data-name="Rectangle 645" width="7.309" height="7.309" rx="2" transform="translate(994.518 5392.559) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_632" data-name="Rectangle 632" width="7.309" height="7.309" rx="2" transform="translate(1010.846 5377.756) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_637" data-name="Rectangle 637" width="7.309" height="7.309" rx="2" transform="translate(1006.846 5386.756) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_633" data-name="Rectangle 633" width="7.309" height="7.309" rx="2" transform="translate(1019.174 5380.953) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_636" data-name="Rectangle 636" width="7.309" height="7.309" rx="2" transform="translate(1015.174 5389.953) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_634" data-name="Rectangle 634" width="7.309" height="7.309" rx="2" transform="translate(1027.5 5384.149) rotate(25)" fill="#c8d1e2"/>
+      <rect id="Rectangle_635" data-name="Rectangle 635" width="7.309" height="7.309" rx="2" transform="translate(1023.5 5393.149) rotate(25)" fill="#c8d1e2"/>
+    </g>
+  </g>
+</svg>
